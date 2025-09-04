@@ -1,0 +1,31 @@
+.messages-page {
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.messages-page h1 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.messages-list {
+  list-style: none;
+  padding: 0;
+}
+
+.message-item {
+  background: #f1f1f1;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.message-item h3 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.message-item p {
+  margin: 0;
+}

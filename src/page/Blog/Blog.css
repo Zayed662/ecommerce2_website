@@ -1,0 +1,25 @@
+.blog-page {
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.blog-page h1 {
+  font-size: 2.5rem;
+  color: #007bff;
+  margin-bottom: 30px;
+}
+
+.blog-post {
+  margin-bottom: 25px;
+}
+
+.blog-post h2 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.blog-post p {
+  font-size: 1rem;
+  line-height: 1.7;
+}

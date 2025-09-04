@@ -1,0 +1,22 @@
+.accessories-page {
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.accessories-page h1 {
+  font-size: 2.5rem;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.accessories-page p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.accessories-page ul {
+  list-style: disc;
+  padding-left: 20px;
+  font-size: 1.05rem;
+}
